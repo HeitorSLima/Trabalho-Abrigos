@@ -31,10 +31,7 @@ export class SistemaAbrigos {
             return;
         }
         
-        this.abrigos.forEach((abrigo, index) => {
-            console.log(`${index + 1}. ${abrigo.getNome()} - ${abrigo.getCidade()}`);
-        });
-
+        
         console.log("        NOME        |        ENDERECO        |   TELEFONE   | CAPACIDADE | VAGAS DISPONÍVEIS | CIDADE");
         console.log("---------------------------------------------------------------------------------------------------------------");
         this.abrigos.forEach(a => {

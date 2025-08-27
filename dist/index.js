@@ -92,6 +92,7 @@ while (controlador) {
         case 4:
             console.log("Aplicativo encerrado");
             controlador = false;
+            break;
         default:
             console.log("Essa opção não existe");
     }
